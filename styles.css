@@ -104,3 +104,9 @@ CLASS SELECTORS (.)
   transform: translateY(0);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
+/* ================================
+ID SELECTORS (#)
+================================ */
+#main-section {
+  margin: 40px 0;
+}
