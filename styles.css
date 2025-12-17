@@ -138,3 +138,27 @@ a[target="_blank"]::after {
   content: " ↗";
   font-size: 0.8em;
 }
+/* ================================
+PSEUDO-CLASS SELECTORS
+================================ */
+a {
+  color: #264de4;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+a:hover {
+  color: #3498db;
+  text-decoration: underline;
+}
+a:visited {
+  color: #8e44ad;
+}
+a:active {
+  color: #c0392b;
+}
+li:first-child {
+  font-weight: bold;
+}
+li:last-child {
+  margin-bottom: 0;
+}
